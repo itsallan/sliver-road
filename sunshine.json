@@ -6,6 +6,20 @@
     "websiteUrl": "https://kawogomovies.com/",
     "tvVersions": [
         {
+            "version": "1.1.6.Onion",
+            "releaseDate": "2026-11-28",
+            "mandatory": false,
+            "releaseNotes": [
+                "Added: Profiles",
+                "Fixed: Delay in returning search results",
+                "Added: Translators rows"
+            ],
+            "state": "LATEST",
+            "supported": true,
+            "maintenance": false,
+            "maintenanceMessage": ""
+        },
+        {
             "version": "1.1.5.Onion",
             "releaseDate": "2026-11-10",
             "mandatory": true,
@@ -214,6 +228,21 @@
         }
     ],
     "versions": [
+        {
+            "version": "1.4.5.Onion",
+            "releaseDate": "2026-11-28",
+            "mandatory": false,
+            "releaseNotes": [
+                "Added: Profiles and watch parties",
+                "Fixed: Delay in returning search results",
+                "Fixed: Delay in returning collections results",
+                "Added: Filters options for translators"
+            ],
+            "state": "LATEST",
+            "supported": true,
+            "maintenance": false,
+            "maintenanceMessage": ""
+        },
         {
             "version": "1.4.4.Onion",
             "releaseDate": "2026-11-10",

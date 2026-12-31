@@ -6,6 +6,21 @@
     "websiteUrl": "https://kawogomovies.com/",
     "tvVersions": [
         {
+            "version": "1.1.7.Onion",
+            "releaseDate": "2026-12-31",
+            "mandatory": false,
+            "releaseNotes": [
+                "Added: Year and genre filters for translators",
+                "Added: View more on the translators row",
+                "Fixed: Crash and repeated titles in long lists",
+                "Fixed: Content not loading when the TV clock is wrong"
+            ],
+            "state": "LATEST",
+            "supported": true,
+            "maintenance": false,
+            "maintenanceMessage": ""
+        },
+        {
             "version": "1.1.6.Onion",
             "releaseDate": "2026-11-28",
             "mandatory": false,
@@ -228,6 +243,21 @@
         }
     ],
     "versions": [
+        {
+            "version": "1.4.6.Onion",
+            "releaseDate": "2026-12-31",
+            "mandatory": false,
+            "releaseNotes": [
+                "Added: Share VJs, playlists and collections, and open their links in the app",
+                "Added: Watch party invites open in the app",
+                "Added: One-tap sign in with your last account",
+                "Fixed: Download and memory crashes"
+            ],
+            "state": "LATEST",
+            "supported": true,
+            "maintenance": false,
+            "maintenanceMessage": ""
+        },
         {
             "version": "1.4.5.Onion",
             "releaseDate": "2026-11-28",

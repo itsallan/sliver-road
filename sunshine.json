@@ -6,6 +6,18 @@
     "websiteUrl": "https://kawogomovies.com/",
     "tvVersions": [
         {
+            "version": "1.1.8.Onion",
+            "releaseDate": "2027-01-02",
+            "mandatory": false,
+            "releaseNotes": [
+                "Fixed: Updates failing to install"
+            ],
+            "state": "LATEST",
+            "supported": true,
+            "maintenance": false,
+            "maintenanceMessage": ""
+        },
+        {
             "version": "1.1.7.Onion",
             "releaseDate": "2026-12-31",
             "mandatory": false,
